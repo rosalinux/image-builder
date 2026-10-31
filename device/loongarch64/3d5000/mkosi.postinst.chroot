@@ -20,9 +20,10 @@ fi
 
 filename=$(basename "$vmlinuz")
 
+mkdir -p /boot/loader/entries/
 cat > /boot/loader/entries/rosa.conf <<EOF
 title ROSA Linux Fresh 13
 linux /$(basename "$vmlinuz")
 initrd /$(basename "$initrd")
-options root=LABEL=rootfs console=ttyS0
+options root=LABEL=rootfs console=tty0 console=ttyS0 efi=debug loglevel=7
 EOF

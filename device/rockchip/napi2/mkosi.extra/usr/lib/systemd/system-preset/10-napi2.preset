@@ -1,3 +1,3 @@
 enable sshd.service
-enable systemd-networkd.service
+enable cosmic-greeter.service
 enable systemd-growfs-root.service

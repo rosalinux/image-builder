@@ -1,0 +1,5 @@
+[rosa13-contrib-release]
+name=ROSA 13 contrib (aarch64)
+baseurl=https://abf-downloads.rosa.ru/rosa13/repository/$basearch/contrib/release/
+enabled=1
+gpgcheck=0
