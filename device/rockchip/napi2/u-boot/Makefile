@@ -19,7 +19,7 @@ JOBS := $(shell nproc)
 ifeq ($(FLAVOR),mainline)
 SRC_DIR   := u-boot-mainline
 UBOOT_REPO := https://github.com/u-boot/u-boot.git
-UBOOT_REF  := v2025.07
+UBOOT_REF  := v2026.10
 DEFCONFIG  := napi2-rk3568_defconfig
 PATCHES    := $(sort $(wildcard patches-mainline/*.patch))
 else
